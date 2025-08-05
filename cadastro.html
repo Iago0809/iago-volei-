@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Cadastro - Escola de Vôlei ProAtiva</title>
+  <link rel="stylesheet" href="style.css" />
+  <script src="js/script.js" defer></script>
+</head>
+<body>
+  <header>
+    <h1>Escola de Vôlei ProAtiva</h1>
+    <nav>
+      <ul>
+        <li><a href="index.html">Início</a></li>
+        <li><a href="sobre.html">Sobre</a></li>
+        <li><a href="programas.html">Programas</a></li>
+        <li><a href="galeria.html">Galeria</a></li>
+        <li><a href="cadastro.html">Cadastro</a></li>
+        <li><a href="contato.html">Contato</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <h2>Cadastro do Aluno</h2>
+    <form id="cadastroForm">
+      <label for="nome">Nome Completo:</label>
+      <input type="text" id="nome" required />
+
+      <label for="idade">Idade:</label>
+      <input type="number" id="idade" required />
+
+      <label for="categoria">Categoria:</label>
+      <select id="categoria" required>
+        <option value="">Selecione</option>
+        <option value="infantil">Infantil (8-12 anos)</option>
+        <option value="juvenil">Juvenil (13-17 anos)</option>
+        <option value="adulto">Adulto (18+)</option>
+      </select>
+
+      <label for="email">Email para contato:</label>
+      <input type="email" id="email" required />
+
+      <button type="submit">Enviar Cadastro</button>
+    </form>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 Escola de Vôlei ProAtiva. Todos os direitos reservados.</p>
+  </footer>
+</body>
+</html>
